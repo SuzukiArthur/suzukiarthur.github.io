@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+  body {
+    font-family: Arial;
+    text-align: center;
+    background: #f0f2f5;
+    padding: 50px;
+  }
+  input, button {
+    padding: 10px;
+    margin: 5px;
+    font-size: 1rem;
+  }
+  button {
+    background: #007acc;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  #resultado {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #007acc;
+  }
+</style>>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora - Arthur Yuji</title>
+</head>
+<body>
+    <h1>Calculadora</h1>
+    <input type="number" id="num1" placeholder="Primeiro número">
+    <input type="number" id="num2" placeholder="Segundo número">
+    <button>Somar</button>
+    <button>Subtrair</button>
+    <button>Multiplicar</button>
+    <button>Dividir</button>
+    <p id="Resultado"></p>
+
+    <script>
+    // Pegar os elementos
+    const num1 = document.getElementById('num1');
+    const num2 = document.getElementById('num2');
+    const resultado = document.getElementById('Resultado');
+
+    // Função somar
+    function somar() {
+        const valor1 = Number(num1.value);
+        const valor2 = Number(num2.value);
+        resultado.innerHTML = `Resultado: ${(valor1 + valor2)}`;
+    }
+
+    // Adicionar evento no botão
+    document.querySelectorAll('button')[0].onclick = somar;
+
+    // Função subtrair
+    function subtrair(){
+        const valor1 = Number(num1.value);
+        const valor2 = Number(num2.value);
+        resultado.innerHTML = `Resultado: ${(valor1 - valor2)}`;
+    }
+
+    document.querySelectorAll('button')[1].onclick = subtrair;
+
+    // Função multiplicar
+    function multiplicar(){
+        const valor1 = Number(num1.value);
+        const valor2 = Number(num2.value);
+        resultado.innerHTML = `Resultado: ${(valor1 * valor2)}`;
+    }
+
+    document.querySelectorAll('button')[2].onclick = multiplicar;
+
+    // Função dividir
+    function dividir(){
+        const valor1 = Number(num1.value);
+        const valor2 = Number(num2.value);
+        resultado.innerHTML = `Resultado: ${(valor1 / valor2)}`;
+    }
+
+    document.querySelectorAll('button')[3].onclick = dividir;
+    </script>
+</body>
+</html>
